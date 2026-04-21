@@ -1,0 +1,65 @@
+# =============================================================================
+# tqstack — .gitignore
+# =============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# --- Generated / Runtime ---
+*.log
+config.env
+*.safetensors
+*.bin
+
+# --- Large reference data (not part of the release) ---
+poorsman-v2-reference/
+dev/
+
+# --- Internal development docs ---
+AGENT-INSTRUCTIONS.md
+full-specification.md
+QWEN.md
+tqstack-hybrid-attention-Technical-Specification.md
+tqstack-hybrid-attention-Technical-Specification-REVISED.md
+TURBOQUANT_PATCH_FIX.md
+BENCHMARK_RESULTS.md
+BENCHMARK_RESULTS_LONG.md
+BENCHMARK_RESULTS_HYBRID_POC.md
+benchmark.py
+benchmark_long_context.py
+benchmark_hybrid_qwen.py
+
+# --- Qwen Code internal ---
+.qwen/
